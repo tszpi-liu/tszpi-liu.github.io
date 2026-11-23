@@ -100,3 +100,26 @@ body,button{font-family:Arial,Helvetica,sans-serif}
   .project-details p,.entry p,.skill-detail li{font-size:13px}
   .homepage-news-panel .homepage-news-item div{font-size:13px}
 }
+
+
+/* Compact project cards: event tags, results and award share a consistent highlight. */
+.project-heading>.project-event-label{display:inline-block;width:max-content;margin-bottom:7px;padding:4px 8px;border:1px solid #9abca3;border-radius:4px;background:#eef7ef;color:#2f6b3d;font-size:10px;line-height:1.2;letter-spacing:.08em;text-transform:uppercase}
+.project-meta.project-award-highlight-home,.project-igem-results{border:1px solid #e0b18c;border-radius:5px;background:#fff3e8;color:#9b4d28!important}
+.project-meta.project-award-highlight-home{display:inline-flex;align-items:center;gap:9px;margin-top:7px!important;padding:6px 9px}
+.project-meta.project-award-highlight-home strong,.project-igem-results strong{color:#9b4d28}
+.project-meta.project-award-highlight-home span{color:#b96f4a}
+.project-igem-results{display:block;margin-top:14px!important;padding:8px 11px;font-size:12px!important;line-height:1.55!important}
+.featured-project-entry.project-entry{padding:14px 18px}
+.featured-project-entry .project-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(100px,120px);gap:16px;align-items:stretch}
+.featured-project-entry .project-copy{display:contents}
+.featured-project-entry .project-heading{grid-column:1/-1;min-width:0}
+.featured-project-entry .project-heading h3{margin-bottom:2px}
+.featured-project-entry .project-heading h3 a{display:inline}
+.featured-project-entry .project-authors-home{margin:3px 0 0;text-align:left}
+.featured-project-entry .project-details{grid-column:1;text-align:left}
+.featured-project-entry .project-details>p{margin-top:4px;margin-bottom:0;line-height:1.5}
+.featured-project-entry .project-details>.project-meta{margin-top:7px!important;padding:6px 9px}
+.featured-project-entry .project-award{align-self:end;justify-self:end;width:100%;max-width:120px;margin:0 0 1px;transform:none}
+.featured-project-entry .project-award img{display:block;width:100%;height:auto;object-fit:contain}
+@media(max-width:760px){.featured-project-entry.project-entry{padding:12px 14px}.featured-project-entry .project-feature{grid-template-columns:minmax(0,1fr) minmax(105px,30%);gap:12px}.featured-project-entry .project-award{width:100%;max-width:135px;margin:0 0 1px;transform:none}}
+@media(max-width:480px){.featured-project-entry .project-feature{grid-template-columns:1fr}.featured-project-entry .project-award{width:min(100%,290px);margin:4px 0 0;transform:none}}
