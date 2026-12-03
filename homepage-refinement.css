@@ -131,3 +131,6 @@ body,button{font-family:Arial,Helvetica,sans-serif}
 .project-heading>.project-event-label{max-width:100%;width:fit-content;white-space:normal}
 #projects .project-group+.project-group .project-event-label{text-transform:none;letter-spacing:.015em}
 @media(max-width:760px){#projects .project-group>.project-entry{padding:17px}#projects .project-group>.featured-project-entry{padding:12px 14px}}
+
+/* One shared project-card frame; keep TILT's inner layout borderless. */
+#projects .featured-project-entry>.project-feature{padding:0!important;border:0!important;border-radius:0!important;outline:0!important;background:transparent!important;box-shadow:none!important}
